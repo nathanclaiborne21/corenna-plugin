@@ -1,6 +1,6 @@
 ---
 name: build-app
-description: Build a signed Android app (.apk or .aab) or an iPhone app (.ipa, beta) from the user's GitHub repo with Corenna, from first check to the download link. Use when the user asks to turn a repo into a mobile app, make an APK, build for Android or iPhone, or get an installable app from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project.
+description: "Build a signed Android app (.apk or .aab) or an iPhone app (.ipa, beta) from the user's GitHub repo with Corenna, from first check to the download link. Use when the user asks to turn a repo into a mobile app, make an APK, build for Android or iPhone, or get an installable app from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project."
 ---
 
 # Build an app with Corenna

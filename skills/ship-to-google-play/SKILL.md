@@ -1,6 +1,6 @@
 ---
 name: ship-to-google-play
-description: Get an Android app onto Google Play with Corenna: build the signed .aab and send it to a Play track, or hand it over for upload. Use when the user wants to publish, release or update their app on Google Play, or asks for an AAB.
+description: "Get an Android app onto Google Play with Corenna: build the signed .aab and send it to a Play track, or hand it over for upload. Use when the user wants to publish, release or update their app on Google Play, or asks for an AAB."
 ---
 
 # Ship to Google Play

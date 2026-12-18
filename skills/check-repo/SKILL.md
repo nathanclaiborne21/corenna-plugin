@@ -1,6 +1,6 @@
 ---
 name: check-repo
-description: Check whether a public GitHub repo can be built into a signed Android or iPhone app with Corenna, and what is missing, before anything is set up. Use when the user asks if their repo, or their Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo app, can become a mobile app, or what Google Play or Apple might object to.
+description: "Check whether a public GitHub repo can be built into a signed Android or iPhone app with Corenna, and what is missing, before anything is set up. Use when the user asks if their repo, or their Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo app, can become a mobile app, or what Google Play or Apple might object to."
 ---
 
 # Check a repo before building

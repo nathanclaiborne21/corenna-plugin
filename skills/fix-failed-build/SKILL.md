@@ -1,6 +1,6 @@
 ---
 name: fix-failed-build
-description: Find out why a Corenna build failed, fix the cause in the user's repo and build again. Use when a Corenna build failed, when check_project reports a problem in the code, or when the user shares a Corenna build error.
+description: "Find out why a Corenna build failed, fix the cause in the user's repo and build again. Use when a Corenna build failed, when check_project reports a problem in the code, or when the user shares a Corenna build error."
 ---
 
 # Fix a failed build
