@@ -1,0 +1,15 @@
+{
+  "name": "corenna",
+  "owner": {
+    "name": "Corenna",
+    "email": "support@corenna.dev"
+  },
+  "description": "Corenna's plugin for Claude: build signed Android apps, and iPhone apps in beta, from a GitHub repo.",
+  "plugins": [
+    {
+      "name": "corenna",
+      "source": "./",
+      "description": "Turn a GitHub repo into a signed Android app, or an iPhone app in beta, from Claude: check the repo, set up signing, build, fix a failed build, get the app file and ship it to Google Play."
+    }
+  ]
+}

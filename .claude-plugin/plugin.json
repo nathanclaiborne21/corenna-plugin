@@ -1,0 +1,29 @@
+{
+  "name": "corenna",
+  "displayName": "Corenna",
+  "icon": "./.claude-plugin/icon.jpg",
+  "version": "1.0.0",
+  "description": "Turn a GitHub repo into a signed Android app, or an iPhone app in beta, from Claude: check the repo, set up signing, build, fix a failed build, get the app file and ship it to Google Play.",
+  "author": {
+    "name": "Corenna",
+    "email": "support@corenna.dev",
+    "url": "https://corenna.dev"
+  },
+  "homepage": "https://corenna.dev/connect",
+  "privacyPolicyUrl": "https://corenna.dev/privacy",
+  "repository": "https://github.com/nathanclaiborne21/corenna-tip-splitter",
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "iphone",
+    "apk",
+    "aab",
+    "google-play",
+    "flutter",
+    "react-native",
+    "expo",
+    "capacitor",
+    "lovable",
+    "mobile-app"
+  ]
+}
