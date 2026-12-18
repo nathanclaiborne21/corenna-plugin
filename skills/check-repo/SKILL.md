@@ -17,4 +17,4 @@ Use Corenna's `check_repo` tool. It works on any public GitHub repo, before the 
 
 If `check_repo` can't read the repo, it is probably private. A private repo can't be checked this way: add it as a Corenna project (`build-app`, step 1) and run `check_project`, which reads it through Corenna's GitHub App.
 
-People without a Corenna account can run the same check at https://corenna.dev/check.
+People without a Corenna account can run the same check on Corenna's website.
