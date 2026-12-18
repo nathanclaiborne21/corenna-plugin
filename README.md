@@ -27,11 +27,11 @@ Building an Android app is free. Downloading the finished file, or sending it to
 
 ## Install
 
-- **Claude on the web, the desktop app or Cowork:** open Customize > Plugins, choose Add > Add marketplace, enter `nathanclaiborne21/corenna-tip-splitter`, then add Corenna. Connect the Corenna connector from the plugin's page and sign in with your Corenna account.
+- **Claude on the web, the desktop app or Cowork:** open Customize > Plugins, choose Add > Add marketplace, enter `nathanclaiborne21/corenna-plugin`, then add Corenna. Connect the Corenna connector from the plugin's page and sign in with your Corenna account.
 - **Claude Code:**
 
 ```
-/plugin install corenna --marketplace nathanclaiborne21/corenna-tip-splitter
+/plugin install corenna --marketplace nathanclaiborne21/corenna-plugin
 ```
 
 ## Getting started

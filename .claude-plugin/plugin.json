@@ -11,7 +11,7 @@
   },
   "homepage": "https://corenna.dev/connect",
   "privacyPolicyUrl": "https://corenna.dev/privacy",
-  "repository": "https://github.com/nathanclaiborne21/corenna-tip-splitter",
+  "repository": "https://github.com/nathanclaiborne21/corenna-plugin",
   "license": "MIT",
   "keywords": [
     "android",
