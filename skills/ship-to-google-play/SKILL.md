@@ -15,4 +15,4 @@ Google Play needs the app built from its GitHub repo. A project that was added f
 4. Tell the user Google's own rule: a brand-new app's first release has to be created by hand in Play Console. Every update after that can come from Corenna.
 5. Version codes: every build gets a higher version code. If the app is already on Google Play from somewhere else, the user sets the project's next build number above their latest release once on Corenna's website, and Corenna counts up from there.
 
-Building an Android app is free. Downloading the file or sending it to Google Play needs a Corenna plan; the current prices are on Corenna's pricing page. For iPhone, the user uploads the .ipa to App Store Connect themselves.
+Building an Android app is free. Downloading the file or sending it to Google Play needs a Corenna plan; the current prices are on Corenna's pricing page. For iPhone, the user presses Send to TestFlight on the finished build on Corenna's website, which is new and needs an App Store Connect API key on the project's Signing tab, or uploads the .ipa to App Store Connect themselves. Submitting the app for App Store review stays with them.

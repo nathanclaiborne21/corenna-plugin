@@ -4,7 +4,9 @@ Corenna turns a GitHub repo into a signed Android app (an .apk to put on a phone
 
 No GitHub repo yet? If your app is published on Lovable, Netlify, Vercel or Cloudflare Pages, Corenna can build an Android app from its address, as an .apk to install on a phone. **To publish on Google Play or the App Store, you still need a GitHub repo for your app.**
 
-This plugin connects Claude to Corenna and teaches Claude the whole path: check the repo, add it as a project, set up signing, start the build, fix a failed build in your repo, hand you the app file and send it to Google Play.
+This plugin connects Claude to Corenna and teaches Claude the whole path: check the repo, add it as a project, set up signing, start the build, fix a failed build in your repo, hand you the app file and send it to Google Play or TestFlight.
+
+**Sending iPhone builds to TestFlight is new.** You press Send to TestFlight on the finished build on Corenna's website, and it follows the upload until Apple has processed it. It needs three things: an App Store Connect API key, saved once on the project's Signing tab; an app that already exists in App Store Connect; and a build signed with an App Store provisioning profile. No customer's upload has gone through it yet, so if one fails, the build page says why and the .ipa is still yours to upload by hand. Submitting the app for App Store review stays with you.
 
 ## What's inside
 
