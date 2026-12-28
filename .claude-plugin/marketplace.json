@@ -4,12 +4,12 @@
     "name": "Corenna",
     "email": "support@corenna.dev"
   },
-  "description": "Corenna's plugin for Claude: build signed Android apps, and iPhone apps in beta, from a GitHub repo.",
+  "description": "Corenna's plugin for Claude: build signed Android and iPhone apps from a GitHub repo.",
   "plugins": [
     {
       "name": "corenna",
       "source": "./",
-      "description": "Turn a GitHub repo into a signed Android app, or an iPhone app in beta, from Claude: check the repo, set up signing, build, fix a failed build, get the app file and ship it to Google Play."
+      "description": "Turn a GitHub repo into a signed Android or iPhone app, from Claude: check the repo, set up signing, build, fix a failed build, get the app file and ship it to Google Play."
     }
   ]
 }

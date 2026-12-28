@@ -1,6 +1,6 @@
 # Corenna plugin for Claude
 
-Corenna turns a GitHub repo into a signed Android app (an .apk to put on a phone, or an .aab for Google Play) or an iPhone app (an .ipa, in beta), with no Mac, Xcode or Android Studio. It builds Flutter, React Native and Expo apps, Capacitor apps, and apps made with Lovable, Bolt, v0, Vite or Next.js.
+Corenna turns a GitHub repo into a signed Android app (an .apk to put on a phone, or an .aab for Google Play) or an iPhone app (an .ipa), with no Mac, Xcode or Android Studio. It builds Flutter, React Native and Expo apps, Capacitor apps, and apps made with Lovable, Bolt, v0, Vite or Next.js.
 
 This plugin connects Claude to Corenna and teaches Claude the whole path: check the repo, add it as a project, set up signing, start the build, fix a failed build in your repo, hand you the app file and send it to Google Play.
 
@@ -23,7 +23,7 @@ This plugin connects Claude to Corenna and teaches Claude the whole path: check 
 
 ## Pricing
 
-Building an Android app is free. Downloading the finished file, or sending it to Google Play, needs a Corenna plan: see the current prices on [corenna.dev/pricing](https://corenna.dev/pricing). iPhone builds are in beta and need a plan and an Apple Developer account. Corenna runs no AI: Claude does the reading and fixing, on your own Claude plan.
+Building an Android app is free. Downloading the finished file, or sending it to Google Play, needs a Corenna plan: see the current prices on [corenna.dev/pricing](https://corenna.dev/pricing). iPhone builds are newer than Android builds, and need a plan and an Apple Developer account. Corenna runs no AI: Claude does the reading and fixing, on your own Claude plan.
 
 ## Getting started
 

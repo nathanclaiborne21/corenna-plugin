@@ -1,6 +1,6 @@
 ---
 name: build-app
-description: "Build a signed Android app (.apk or .aab) or an iPhone app (.ipa, beta) from the user's GitHub repo with Corenna, from first check to the download link. Use when the user asks to turn a repo into a mobile app, make an APK, build for Android or iPhone, or get an app file from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project."
+description: "Build a signed Android app (.apk or .aab) or an iPhone app (.ipa) from the user's GitHub repo with Corenna, from first check to the download link. Use when the user asks to turn a repo into a mobile app, make an APK, build for Android or iPhone, or get an app file from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project."
 ---
 
 # Build an app with Corenna
@@ -21,13 +21,13 @@ Call `check_project` with the project's id and platform. For each problem, follo
 ## 3. Set up signing
 
 - Android: call `setup_android_signing` once per project. Then tell the user to open the Signing link it returns and select "Show keystore credentials" to save the key's passwords and file somewhere safe: every future update of the app has to be signed with that same key. If the app is already on Google Play with its own key, the user uploads that key on the project's Signing tab instead of making a new one.
-- iPhone (beta): the user adds their Apple certificate, its password and the provisioning profile on the project's Signing tab. Only they can.
+- iPhone: the user adds their Apple certificate, its password and the provisioning profile on the project's Signing tab. Only they can.
 
 Never ask the user to paste passwords, keys, signing files or tokens into the chat. Those are entered on Corenna's website only.
 
 ## 4. Say how plans work, before building
 
-Building an Android app is free. Downloading the finished file needs a Corenna plan; the current prices are on Corenna's pricing page. iPhone builds are in beta and need a plan and an Apple Developer account before they start.
+Building an Android app is free. Downloading the finished file needs a Corenna plan; the current prices are on Corenna's pricing page. iPhone builds are newer than Android builds, and need a plan and an Apple Developer account before they start.
 
 ## 5. Start the build
 
@@ -35,7 +35,7 @@ Call `trigger_build` with the project's id, the platform and a `build_type`:
 
 - `apk`: an app file for an Android phone, for testing or sharing.
 - `aab`: the file Google Play takes. See the `ship-to-google-play` skill.
-- `ipa`: an iPhone app (beta).
+- `ipa`: an iPhone app.
 
 ## 6. Follow it
 
