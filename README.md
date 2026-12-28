@@ -2,6 +2,8 @@
 
 Corenna turns a GitHub repo into a signed Android app (an .apk to put on a phone, or an .aab for Google Play) or an iPhone app (an .ipa), with no Mac, Xcode or Android Studio. It builds Flutter, React Native and Expo apps, Capacitor apps, and apps made with Lovable, Bolt, v0, Vite or Next.js.
 
+No GitHub repo yet? If your app is published on Lovable, Netlify, Vercel or Cloudflare Pages, Corenna can build an Android app from its address, as an .apk to install on a phone. **To publish on Google Play or the App Store, you still need a GitHub repo for your app.**
+
 This plugin connects Claude to Corenna and teaches Claude the whole path: check the repo, add it as a project, set up signing, start the build, fix a failed build in your repo, hand you the app file and send it to Google Play.
 
 ## What's inside
@@ -9,15 +11,15 @@ This plugin connects Claude to Corenna and teaches Claude the whole path: check 
 - **Corenna connector.** The plugin points at Corenna's server, the same one as [Corenna's listing in Claude's connector directory](https://claude.ai/directory/corenna). If you have both, Claude sees one set of tools. You sign in with your Corenna account the first time.
 - **Skills**, which are instructions Claude follows when they fit your request:
   - `check-repo`: says whether a public repo can become an app and what is missing, before anything is set up.
-  - `build-app`: takes a repo from first check to the app file.
+  - `build-app`: takes a repo, or the address your app is published at, from first check to the app file.
   - `fix-failed-build`: reads a failed build's log, fixes the cause in your repo and builds again.
-  - `ship-to-google-play`: builds the signed .aab and gets it onto a Google Play track.
+  - `ship-to-google-play`: builds the signed .aab from your repo and gets it onto a Google Play track.
 
 ## What it reads and sends
 
 - The plugin has no code of its own. It is instructions plus the address of Corenna's server.
 - When you ask for it, Claude uses Corenna's tools on your own Corenna account. They read your projects, builds and build logs, read files in your repo, start builds, and, when you ask for a fix, save it to the branch Corenna builds from. Every change shows on GitHub, where you can undo it.
-- Builds run on GitHub Actions in your own repo.
+- Builds run on GitHub Actions in your own repo. An app added from its published address is built in Corenna's build repository instead.
 - Signing passwords, keystores and Apple certificates never pass through the chat. You add those on Corenna's website.
 - Nothing is sent anywhere except [Corenna's server](https://dqwnwgkjhbiluockgnji.supabase.co/functions/v1/mcp), and only when one of its tools runs. See Corenna's [privacy policy](https://corenna.dev/privacy) and [terms](https://corenna.dev/terms).
 

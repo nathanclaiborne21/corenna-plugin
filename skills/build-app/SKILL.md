@@ -1,18 +1,21 @@
 ---
 name: build-app
-description: "Build a signed Android app (.apk or .aab) or an iPhone app (.ipa) from the user's GitHub repo with Corenna, from first check to the download link. Use when the user asks to turn a repo into a mobile app, make an APK, build for Android or iPhone, or get an app file from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project."
+description: "Build a signed Android app (.apk or .aab) or an iPhone app (.ipa) from the user's GitHub repo with Corenna, or an Android .apk from the address their app is published at, from first check to the download link. Use when the user asks to turn a repo or a published app into a mobile app, make an APK, build for Android or iPhone, or get an app file from a Lovable, Bolt, v0, Vite, Next.js, Flutter, React Native or Expo project."
 ---
 
 # Build an app with Corenna
 
-Corenna builds the app on GitHub Actions in the user's own repo and signs it. Work through these steps in order, and tell the user what you're doing at each one.
+Corenna builds the app on GitHub Actions in the user's own repo and signs it. An app added from its published address is built in Corenna's build repository instead. Work through these steps in order, and tell the user what you're doing at each one.
 
 ## 1. Find or add the project
 
-- Call `list_projects` with `search` set to the repo's name.
-- If the repo isn't a project yet, call `add_project` with `github_url`. It fills in the app name, app ID, framework and branch from the repo.
+- Call `list_projects` with `search` set to the name of the repo or the app.
+- If the account has no apps yet, ask the user for their app's link: its GitHub repo, or the address it is published at.
+- If the app isn't a project yet, call `add_project` with that link as `github_url`. From a repo, it fills in the app name, app ID, framework and branch.
   - If the result has a link for adding Corenna's GitHub App to the repo, give the link to the user, wait until they say it's done, then call `add_project` again.
   - If it asks the user to connect their GitHub account (a one-time step, so Corenna can confirm they can push to the repo), give them that link, wait until they say it's done, then call `add_project` again.
+
+A published address works for apps on Lovable, Netlify, Vercel or Cloudflare Pages. It makes an Android app that opens the site, as an `apk` to install on a phone. **It can't go to a store: to publish on Google Play or the App Store, the user still needs a GitHub repo for the app.** Tell them so before you add an address. If they want to publish, ask for the repo and add that instead; if they have none, their app builder can usually connect the app to GitHub.
 
 ## 2. Run the pre-build check
 
@@ -33,9 +36,9 @@ Building an Android app is free. Downloading the finished file needs a Corenna p
 
 Call `trigger_build` with the project's id, the platform and a `build_type`:
 
-- `apk`: an app file for an Android phone, for testing or sharing.
-- `aab`: the file Google Play takes. See the `ship-to-google-play` skill.
-- `ipa`: an iPhone app.
+- `apk`: an app file for an Android phone, for testing or sharing. It is the only type for an app added from its address.
+- `aab`: the file Google Play takes. It needs the app's GitHub repo. See the `ship-to-google-play` skill.
+- `ipa`: an iPhone app. It needs the app's GitHub repo.
 
 ## 6. Follow it
 

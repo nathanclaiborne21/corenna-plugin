@@ -5,6 +5,8 @@ description: "Get an Android app onto Google Play with Corenna: build the signed
 
 # Ship to Google Play
 
+Google Play needs the app built from its GitHub repo. A project that was added from the app's published address can't make an .aab: ask the user for the repo and add it as a project of its own with `add_project` first.
+
 1. Get the project ready with the `build-app` skill (steps 1 to 4). Signing matters here: Google Play only accepts updates signed with the key it already knows. If the app is already on Google Play with its own key, the user uploads that key on the project's Signing tab before the first build, instead of letting Corenna make a new one.
 2. Call `trigger_build` with `build_type: "aab"` and follow it with `get_build`.
 3. When it succeeds, there are two ways to get it to Google Play:
