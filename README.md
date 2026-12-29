@@ -2,11 +2,11 @@
 
 Corenna turns a GitHub repo into a signed Android app (an .apk to put on a phone, or an .aab for Google Play) or an iPhone app (an .ipa), with no Mac, Xcode or Android Studio. It builds Flutter, React Native and Expo apps, Capacitor apps, and apps made with Lovable, Bolt, v0, Vite or Next.js.
 
-No GitHub repo yet? If your app is published on Lovable, Netlify, Vercel or Cloudflare Pages, Corenna can build an Android app from its address, as an .apk to install on a phone. **To publish on Google Play or the App Store, you still need a GitHub repo for your app.**
+No GitHub repo yet? If your app is published on Lovable, Netlify, Vercel or Cloudflare Pages, Corenna can build an Android app from its address, as an .apk to put on a phone. **To publish on Google Play or the App Store, you still need a GitHub repo for your app.**
 
 This plugin connects Claude to Corenna and teaches Claude the whole path: check the repo, add it as a project, set up signing, start the build, fix a failed build in your repo, hand you the app file and send it to Google Play or TestFlight.
 
-**Sending iPhone builds to TestFlight is new.** You press Send to TestFlight on the finished build on Corenna's website, and it follows the upload until Apple has processed it. It needs three things: an App Store Connect API key, saved once on the project's Signing tab; an app that already exists in App Store Connect; and a build signed with an App Store provisioning profile. No customer's upload has gone through it yet, so if one fails, the build page says why and the .ipa is still yours to upload by hand. Submitting the app for App Store review stays with you.
+**Sending iPhone builds to TestFlight is new.** You press Send to TestFlight on the finished build on Corenna's website, and it follows the upload until Apple has processed it. It needs three things: a key you make in App Store Connect, saved once on the project's Signing tab; an app that already exists in App Store Connect; and a build signed with an App Store provisioning profile. No customer's upload has gone through it yet, so if one fails, the build page says why and the .ipa is still yours to upload by hand. Submitting the app for App Store review stays with you.
 
 ## What's inside
 
@@ -21,7 +21,7 @@ This plugin connects Claude to Corenna and teaches Claude the whole path: check 
 
 - The plugin has no code of its own. It is instructions plus the address of Corenna's server.
 - When you ask for it, Claude uses Corenna's tools on your own Corenna account. They read your projects, builds and build logs, read files in your repo, start builds, and, when you ask for a fix, save it to the branch Corenna builds from. Every change shows on GitHub, where you can undo it.
-- Builds run on GitHub Actions in your own repo. An app added from its published address is built in Corenna's build repository instead.
+- Builds run on GitHub Actions in your own repo. An app added from its published address is built in a repo of Corenna's own instead.
 - Signing passwords, keystores and Apple certificates never pass through the chat. You add those on Corenna's website.
 - Nothing is sent anywhere except [Corenna's server](https://dqwnwgkjhbiluockgnji.supabase.co/functions/v1/mcp), and only when one of its tools runs. See Corenna's [privacy policy](https://corenna.dev/privacy) and [terms](https://corenna.dev/terms).
 

@@ -2,7 +2,7 @@
   "name": "corenna",
   "displayName": "Corenna",
   "icon": "./.claude-plugin/icon.jpg",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Turn a GitHub repo into a signed Android or iPhone app, from Claude: check the repo, set up signing, build, fix a failed build, get the app file, then send it to Google Play or TestFlight (new).",
   "author": {
     "name": "Corenna",
